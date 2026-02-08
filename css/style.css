@@ -220,7 +220,7 @@ p {
 */
 .top-banner{
   width:100%;
-  background:url("../img/bg-1.jpeg") no-repeat center;
+  background:url('../images/bg/bg-1.jpg') no-repeat center;
   background-size: cover;
   padding:16.875rem 0 9.375rem;
 }
@@ -451,7 +451,7 @@ footer section Design
   border-color:var(--primary-color);
 }
 
-/* <!--Responsive Design--> */
+
 @media (max-width: 991px) {
 
     /*custom classes  */ 
